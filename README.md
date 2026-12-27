@@ -6,7 +6,7 @@
 
 A complete PDF toolkit that runs 100% in your browser — your files never leave your device. Merge, split, compress, convert, rotate, watermark, and more.
 
-## 🛠️ The 8 Tools
+## Free PDF Tools, unlimited free tools at novatix.agency/tools
 
 | Tool | What it does |
 |------|--------------|
